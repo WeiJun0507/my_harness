@@ -1,0 +1,14 @@
+---
+description: Keep harness documents concise and easy to scan
+globs:
+alwaysApply: true
+---
+
+# Writing Style
+
+- Use short sentences.
+- Prefer short sections over long prose.
+- Use bullets when they improve scanning.
+- State defaults first, then exceptions.
+- Avoid duplicated guidance across files.
+- Be direct and concrete.

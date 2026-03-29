@@ -1,0 +1,17 @@
+---
+description: Match implementation depth to task size and risk
+globs: **/*.dart
+alwaysApply: false
+---
+
+# Implementation Discipline
+
+- Classify the task as `S`, `M`, `L`, or `XL` before coding.
+- Use the lightest workflow that safely fits the task.
+- `S`: minimal diff, no formal plan, only relevant quick checks.
+- `M`: short plan, tight scope, targeted validation.
+- `L` and `XL`: explicit scope, risks, and stronger validation.
+- Format changed files before finishing.
+- Run relevant lint or static analysis for the affected area.
+- Add or update tests when changed behavior has meaningful regression risk.
+- Do not mark implementation done while blocking issues remain.

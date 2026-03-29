@@ -1,0 +1,14 @@
+---
+description: Advance only when exit criteria are met
+globs:
+alwaysApply: true
+---
+
+# Quality Gate
+
+- Before advancing, check whether the current step's exit criteria are met.
+- If not met, revise or interrupt.
+- Use `pass / blocked / residual risk`, not numeric scoring.
+- Never present guesswork as completed work.
+- If the same issue blocks progress twice, stop and ask the user.
+- State any remaining risk explicitly in the final output.
